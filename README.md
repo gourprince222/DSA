@@ -31,6 +31,7 @@ DSA practice solutions in JAVA
 | [0058-length-of-last-word](https://github.com/gourprince222/DSA/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/gourprince222/DSA/tree/master/0242-valid-anagram) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/gourprince222/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3856-trim-trailing-vowels](https://github.com/gourprince222/DSA/tree/master/3856-trim-trailing-vowels) |
 ## Math
 |  |
 | ------- |
