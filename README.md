@@ -7,6 +7,7 @@ DSA practice solutions in JAVA
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gourprince222/DSA/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/gourprince222/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gourprince222/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/gourprince222/DSA/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/gourprince222/DSA/tree/master/0217-contains-duplicate) |
@@ -28,6 +29,7 @@ DSA practice solutions in JAVA
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/gourprince222/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/gourprince222/DSA/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/gourprince222/DSA/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/gourprince222/DSA/tree/master/0242-valid-anagram) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/gourprince222/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -74,4 +76,8 @@ DSA practice solutions in JAVA
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gourprince222/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/gourprince222/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
