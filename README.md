@@ -30,6 +30,7 @@ DSA practice solutions in JAVA
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/gourprince222/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/gourprince222/DSA/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/gourprince222/DSA/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/gourprince222/DSA/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/gourprince222/DSA/tree/master/0242-valid-anagram) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/gourprince222/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -80,4 +81,12 @@ DSA practice solutions in JAVA
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gourprince222/DSA/tree/master/0014-longest-common-prefix) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/gourprince222/DSA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/gourprince222/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
