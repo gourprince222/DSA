@@ -9,6 +9,7 @@ DSA practice solutions in JAVA
 | [0001-two-sum](https://github.com/gourprince222/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/gourprince222/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gourprince222/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/gourprince222/DSA/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/gourprince222/DSA/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/gourprince222/DSA/tree/master/0217-contains-duplicate) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gourprince222/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -77,6 +78,7 @@ DSA practice solutions in JAVA
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gourprince222/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/gourprince222/DSA/tree/master/0027-remove-element) |
 ## Trie
 |  |
 | ------- |
